@@ -260,6 +260,8 @@ body.page-games::before { display: none; }
   .page-games .gh-main { padding: 20px 0 0; }
   .hub-foot { margin-top: 72px; }
   .hub-foot .hub-wrap { flex-direction: column; justify-content: center; gap: 8px; height: auto; padding-top: 20px; padding-bottom: 20px; }
+  .hub-foot nav { flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+  .hub-foot a { white-space: nowrap; }
 }
 /* Today's puzzles: tap-to-play dailies beside (desktop) / under (phone) the hero. Filled by daily-kit.js. */
 .hub-stage { display: grid; grid-template-columns: minmax(0, 1fr) 392px; gap: 24px; margin-top: 32px; align-items: stretch; }

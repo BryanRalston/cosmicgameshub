@@ -1233,6 +1233,16 @@
     ]
   },
   {
+    "title": "Badges for partner games",
+    "url": "/badges",
+    "type": "page",
+    "tags": [
+      "badges",
+      "partner",
+      "featured"
+    ]
+  },
+  {
     "title": "Daily Games Desk",
     "url": "/games/daily",
     "type": "page",
