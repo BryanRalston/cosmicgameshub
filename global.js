@@ -17,6 +17,7 @@
     { href: '/games/rootweave', name: 'Rootweave' },
     { href: '/games/pixle', name: 'Pixle' },
     { href: '/games/orbit', name: 'Orbit' },
+    { href: '/games/noonsworn', name: 'Noonsworn' },
     { href: '/games', name: 'All games' }
   ];
 
