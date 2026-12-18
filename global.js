@@ -356,7 +356,8 @@
     crossword: featuredArt('crossword', 'Crossword', 'Crossword'),
     link: featuredArt('link', 'Link', 'Link'),
     sudoku: featuredArt('sudoku', 'Sudoku', 'Sudoku in progress: a partly filled board, selected cell, and number pad', true),
-    minesweeper: featuredArt('minesweeper', 'Minesweeper', 'Minesweeper mid-game: a half-cleared board with numbers and flagged mines', true)
+    minesweeper: featuredArt('minesweeper', 'Minesweeper', 'Minesweeper mid-game: a half-cleared board with numbers and flagged mines', true),
+    'drift-lot': Object.assign(featuredArt('drift-lot', 'DRIFT LOT', 'DRIFT LOT mid-drift: a red hatchback sliding through a neon city at night, headlights and tire smoke behind it', true), { href: 'https://beli7393.github.io/drift-lot-play/?ref=cosmicgameshub', external: true })
   };
 
   function titleFromSlug(slug) {
@@ -374,7 +375,18 @@
     var blurb = typeof data.blurb === 'string' ? data.blurb : '';
     var card = document.getElementById('gotw');
     if (card) {
-      card.setAttribute('href', '/games/' + slug);
+      if (art && art.href) {
+        card.setAttribute('href', art.href);
+      } else {
+        card.setAttribute('href', '/games/' + slug);
+      }
+      if (art && art.external) {
+        card.setAttribute('target', '_blank');
+        card.setAttribute('rel', 'noopener nofollow');
+      } else {
+        card.removeAttribute('target');
+        card.removeAttribute('rel');
+      }
       var title = document.getElementById('gotwTitle');
       var blurbEl = document.getElementById('gotwBlurb');
       var week = document.getElementById('gotwWeek');
