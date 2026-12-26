@@ -234,6 +234,19 @@
     ]
   },
   {
+    "title": "Quest Defense",
+    "url": "https://quest-defense.netlify.app/quest-defense/",
+    "type": "game",
+    "tags": [
+      "strategy",
+      "tower defense",
+      "towers",
+      "defense",
+      "partner",
+      "community"
+    ]
+  },
+  {
     "title": "Reaction Time Trainer",
     "url": "/games/reaction-trainer",
     "type": "game",

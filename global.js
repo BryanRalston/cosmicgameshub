@@ -357,7 +357,8 @@
     link: featuredArt('link', 'Link', 'Link'),
     sudoku: featuredArt('sudoku', 'Sudoku', 'Sudoku in progress: a partly filled board, selected cell, and number pad', true),
     minesweeper: featuredArt('minesweeper', 'Minesweeper', 'Minesweeper mid-game: a half-cleared board with numbers and flagged mines', true),
-    'drift-lot': Object.assign(featuredArt('drift-lot', 'DRIFT LOT', 'DRIFT LOT mid-drift: a red hatchback sliding through a neon city at night, headlights and tire smoke behind it', true), { href: 'https://beli7393.github.io/drift-lot-play/?ref=cosmicgameshub', external: true })
+    'drift-lot': Object.assign(featuredArt('drift-lot', 'DRIFT LOT', 'DRIFT LOT mid-drift: a red hatchback sliding through a neon city at night, headlights and tire smoke behind it', true), { href: 'https://beli7393.github.io/drift-lot-play/?ref=cosmicgameshub', external: true }),
+    'quest-defense': Object.assign(featuredArt('quest-defense', 'Quest Defense', 'Quest Defense mid-wave: glitch bugs pour from the portal as orange towers fire on a blue bug caught in a targeting ring', true), { href: 'https://quest-defense.netlify.app/quest-defense/', external: true })
   };
 
   function titleFromSlug(slug) {
